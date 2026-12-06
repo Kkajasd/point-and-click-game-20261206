@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Attic — a point and click game</title>
+<meta name="description" content="An original point and click adventure: help Elara the clockmaker wake her brass songbird in a painted attic full of clocks.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="800" aria-label="The Clockmaker's Attic game scene"></canvas>
+
+  <div id="objective-bar">
+    <span id="objective-label">Tonight's task</span>
+    <span id="objective-line">Help Elara the clockmaker wake her brass songbird.</span>
+  </div>
+
+  <div id="dialogue-bar" aria-live="polite">
+    <span id="dialogue-speaker">Elara</span>
+    <p id="dialogue-text">Welcome to the attic.</p>
+  </div>
+
+  <div id="inventory-wrap">
+    <span id="inventory-label">Satchel</span>
+    <div id="inventory-strip" role="group" aria-label="Inventory"></div>
+    <span id="inventory-hint">Click an object, then a hotspot — or press 1 / 2</span>
+  </div>
+
+  <div id="title-screen" class="overlay">
+    <div class="panel">
+      <p class="kicker">A tiny point &amp; click adventure</p>
+      <h1>The Clockmaker&rsquo;s Attic</h1>
+      <p class="story">Elara&rsquo;s brass songbird hasn&rsquo;t sung in weeks. The cuckoo clock lost its winding key, and the bird lost its gear. Wander her attic, talk to her, pet the cat — and wake the little bird before the moon goes down.</p>
+      <button id="begin-button" type="button">Step into the attic</button>
+      <p class="controls">Mouse: click a glowing hotspot &middot; Keyboard: Tab to look around, Enter to use, 1 / 2 to pick up an object, M to mute</p>
+    </div>
+  </div>
+
+  <div id="ending-screen" class="overlay hidden">
+    <div class="panel">
+      <p class="kicker">The attic sings again</p>
+      <h1>She sings!</h1>
+      <p class="story">The little brass bird lifts her wing and pours her song out to the moon, and every clock in the attic ticks along in time. Elara laughs, Miso purrs, and the night feels mended.</p>
+      <p id="ending-stats" class="stats"></p>
+      <button id="again-button" type="button">Play again</button>
+    </div>
+  </div>
+</main>
+<p id="footnote">The Clockmaker&rsquo;s Attic — an original game. Art, story, characters and sounds made for this game; no network needed, it plays offline.</p>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
